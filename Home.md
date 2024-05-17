@@ -1,3 +1,3 @@
 Welcome to the boardgamescorer wiki!
 
-### About KingDomino ###
+### About [KingDomino](full-URL-of-wiki-page) ###
