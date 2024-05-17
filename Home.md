@@ -1,3 +1,3 @@
 Welcome to the boardgamescorer wiki!
 
-### About [KingDomino](full-URL-of-wiki-page) ###
+### About [KingDomino](https://github.com/fruniia/boardgamescorer/wiki/KingDomino-calculate-score) ###
